@@ -1,0 +1,13 @@
+{
+  "baseFontSizeAction": true,
+  "accentColor": "#39166f",
+  "interfaceFontFamily": "",
+  "textFontFamily": "Yuanti TC",
+  "cssTheme": "Border",
+  "monospaceFontFamily": "Yuanti TC",
+  "baseFontSize": 19,
+  "showRibbon": true,
+  "showViewHeader": true,
+  "nativeMenus": true,
+  "translucency": true
+}

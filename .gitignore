@@ -1,0 +1,28 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak.json
+.trash/
+.DS_Store
+
+# 安装包、压缩包等大文件不进版本库
+*.exe
+*.msi
+*.iso
+*.zip
+*.dmg
+
+# 嵌套的独立仓库（如需备份，请单独推送到另一个仓库）
+Python/
+苍穹外卖项目/
+
+# 与个人笔记无关的代码/工具目录，仅保留在本地
+Database/
+docker-file/
+Linux 基础/
+Nginx/
+Prometheus/
+redis/
+script/
+Shell 编程/
+
+.worktrees/

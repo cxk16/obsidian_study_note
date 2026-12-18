@@ -1,0 +1,18 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "absolute",
+  "promptDelete": true,
+  "tabSize": 2,
+  "readableLineLength": false,
+  "showLineNumber": true,
+  "foldIndent": false,
+  "showUnsupportedFiles": true,
+  "showInlineTitle": true,
+  "livePreview": true,
+  "defaultViewMode": "source",
+  "alwaysUpdateLinks": true,
+  "strictLineBreaks": false,
+  "propertiesInDocument": "source",
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./"
+}
