@@ -59,6 +59,18 @@ git config --global user.email "mzcoo1@163.com"
 
 这两项会写进每次提交的 author 字段，GitHub 靠邮箱把提交关联到你的账号。**没配置时 `git commit` 会直接失败。**
 
+> [!NOTE] 创建 .gitignore
+ 暂存所有文件
+git add -A
+ 第一次提交
+git commit -m "feat: 学习记录器 v1.0 — Swing + MySQL/SQLite 双实现 + 模块化侧边栏"
+确认分支叫 main（Git 新版默认就是 main）
+git branch -M main
+ 推送并建立追踪（-u 只需第一次）
+git push -u origin main
+关键点：必须先 commit，push 才有东西可推。你之前报的`src refspec main does not match any` 就是「分支不存在/没有提交」。
+# 5. 推送并建立追踪（-u 只需第一次）
+git push -u origin main
 ### 查看与修改
 
 ```bash
